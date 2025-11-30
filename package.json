@@ -1,0 +1,33 @@
+{
+  "name": "minecraft-launcher",
+  "version": "1.0.0",
+  "description": "Minecraft launcher built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "39.1.1",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "fs-extra": "^11.0.0",
+    "minecraft-launcher-core": "^3.17.3"
+  },
+  "build": {
+    "appId": "com.example.myapp",
+    "productName": "My App",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    }
+  }
+}
